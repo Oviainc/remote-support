@@ -3,8 +3,8 @@
 # Remote Support
 
 Remote support that runs entirely on the owner's own infrastructure. Every
-component — the host agent on each machine, the viewer, and the small server
-that introduces the two ends — lives on hardware the owner controls. There is
+component, the host agent on each machine, the viewer, and the small server
+that introduces the two ends, lives on hardware the owner controls. There is
 no vendor cloud in the path: session traffic never transits a third party's
 servers, and no account with any outside service is required to run it.
 
@@ -28,26 +28,26 @@ iOS does not expose a general remote-control capability to third-party
 software, and this product does not pretend otherwise. Support for an iPhone
 works in tiers:
 
-- **Any iPhone, instantly — view and guide.** The owner starts screen
+- **Any iPhone, instantly: view and guide.** The owner starts screen
   sharing with one tap. The supporter sees the screen, can point and
   annotate, and talks the owner through the fix.
-- **Enrolled iPhone — full control.** Devices provisioned in advance through
+- **Enrolled iPhone: full control.** Devices provisioned in advance through
   the managed automation route accept real taps, swipes and typing from the
   supporter. Enrolment is a one-time setup, done by whoever manages the
-  fleet — never something asked of a person in the middle of a support call.
-- **Bridge-paired iPhone — full control.** A small Bluetooth bridge device
+  fleet, never something asked of a person in the middle of a support call.
+- **Bridge-paired iPhone: full control.** A small Bluetooth bridge device
   sitting near the phone presents itself as a standard keyboard and pointer;
   the screen arrives by mirroring. Works on an unmodified phone, within
   Bluetooth range of the bridge.
 
-The session screen shows the tier in plain language — **View only** or
-**Control available** — so nobody has to guess what a session can do.
+The session screen shows the tier in plain language, **View only** or
+**Control available**, so nobody has to guess what a session can do.
 
 ## Design rules
 
 - **Simple to deploy.** One installer or a single portable binary per
   platform. The rendezvous and relay server is one small self-hosted binary:
-  drop it on any spare machine or small server and it runs — no database to
+  drop it on any spare machine or small server and it runs, no database to
   provision, no cloud account, no licence server phoning home.
 - **Outbound connections only.** Hosts and viewers connect out to the
   owner's server; no inbound ports, no port-forwarding, no firewall rules
@@ -69,7 +69,7 @@ handles each one:
 
 - **Blocked direct connections.** When firewalls or NAT prevent a direct
   path, the owner's own relay carries the session instead. Slower route,
-  same session — never a dead end.
+  same session, never a dead end.
 - **Missing system permissions.** macOS and Android require one-time grants
   (screen recording, accessibility, background exemptions). The agent
   detects a missing grant and shows the owner the exact switch to flip,
@@ -84,10 +84,10 @@ handles each one:
 
 ## Documents
 
-- `SPEC.md` — the full requirement set
-- `ARCHITECTURE.md` — how the system is put together
-- `SECURITY.md` — threat model and non-negotiables
-- `ROADMAP.md` — build phases and their done-definitions
+- `SPEC.md`: the full requirement set
+- `ARCHITECTURE.md`: how the system is put together
+- `SECURITY.md`: threat model and non-negotiables
+- `ROADMAP.md`: build phases and their done-definitions
 
 ## Status
 
